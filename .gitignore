@@ -5,7 +5,6 @@ __pycache__/
 
 # local dev stuff ignore ts
 c
-scrcpy/
 
 # C extensions
 *.so

@@ -1,0 +1,38 @@
+120,16 Max Passed
+
+240,21 MaxIn Failed
+240,16 Passed
+240,18 Passed
+240,20 Failed
+240,19 Failed
+
+90,16 Failed
+90,10 Passed
+90,12 Passed
+90,14 Failed
+90,13 Failed
+
+80,16 Failed
+80,8 Passed
+80,10 Passed
+80,12 Failed
+80,11 Passed
+
+72,9 Passed
+72,11 Failed
+72,10 Passed
+
+- Extras
+100,10 Passed
+100,11 Passed
+100,12 Passed
+100,13 Passed
+100,14 Failed
+
+- Results
+120, 16
+240, 18
+90, 12
+80,11
+72, 10
+100, 13

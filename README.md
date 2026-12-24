@@ -10,9 +10,9 @@ All tests performed were tested on a Meta Quest 3 128gb.
 # What refresh rates does my headset support?
 - Quest 1: 72
 - Quest 2: 72, 80, 90, 120
-- Quest Pro: 72, 80, 90,
+- Quest Pro: 72, 80, 90
 - Quest 3S: 72, 90, 120
-- Quest 3: 72-240 #207+ IS VERY BUGGY. but yes, every drr from 72 to 240
+- Quest 3: 72-240 #207+ is reported buggy by SideQuest, which I saw flashes of passthrough. but yes, every drr from 72 to 240
 
 # How do I use Hurry?
 To use hurry, input one of the supported refresh rates of your headset, then input the SwapInterval.
@@ -20,4 +20,13 @@ SwapInterval is the FPS cap of the headset, so 120hz with a SwapInterval of 2 wo
 Any whole number SwapInterval is supported, but it is recommended to use multiples of 2 (2, 4, 6, 8, etc.)
 
 # What swapIntervals should I use?
-- 120hz: 4-16 (over 16 leads to stuck controller in-game)
+In the tests directory, find your headset if available, if it isn't available, you can refer to another headsets tests.
+
+# Anything extra?
+A graph of the refresh rates and their swapIntervals can be found below.
+![Desmos graph](./images/graph.png)
+
+# Notes
+./scrcpy/scrcpy --no-audio --crop=2064:2208:0:0 -m 1024 --max-fps=60 -b 8M
+?? ./scrcpy/scrcpy -d --display-id=0 --no-audio --no-control --crop=1600:1600:230:300 -m 800 --max-fps=30 -b 2M --video-codec=h265 --print-fps
+

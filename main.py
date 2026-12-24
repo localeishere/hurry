@@ -4,7 +4,7 @@ import os
 import traceback
 
 adb = 'adb' # adb path here
-debug = True # disables device checks
+debug = False # disables device checks
 
 clear = lambda: os.system('cls' if os.name == 'nt' else 'clear') # clear func
 
@@ -26,11 +26,14 @@ def main():
 
     # check adb devices
     if not debug:
-        devices = subprocess.run([adb,'devices']).stdout.strip().splitlines()[1:]
+        devices = subprocess.run([adb,'devices'],capture_output=True,text=True).stdout.strip().splitlines()[1:]
         if len(devices) < 1:
             sys.exit('No ADB devices have been detected.')
         if len(devices) > 1:
             sys.exit('Multiple ADB devices appear to be connected. Devices: ' + str(devices))
+        if 'unauthorized' in devices[0]:
+            sys.exit('Device is unauthorized. Authorize the device in your headset.')
+        print("\n".join(f"{s} ({st})" for s, st in (d.split() for d in devices if d.strip())))
     # start
     while True:
         try:
