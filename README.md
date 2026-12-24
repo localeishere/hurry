@@ -3,7 +3,9 @@
 > I, localeishere, am not responsible for any damage done to your device, I am also not responsible for any moderation caused by using this program.
 
 # Hurry
-Hurry is a tool made to increase predictions on Meta Quest VR headsets, leading to laggy movements (&lt;-----) which in turn makes your controller snap to places.
+Hurry is a Python tool made to increase predictions on Meta Quest VR headsets, leading to laggy movements (&lt;-----) which in turn makes your controller snap to places.
+
+Hurry works over ADB, meaning you need a Meta Developer account (which is free! register at https://developers.facebook.com/documentation/development/register)
 
 Hurry *should* not do any damage to your headset, but it is not garunteed. Proceed at your own risk.
 
