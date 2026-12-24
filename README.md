@@ -34,7 +34,7 @@ Any whole number SwapInterval is supported, but it is recommended to use multipl
 
 # What swapIntervals should I use?
 In the tests directory, find your headset if available, if it isn't available, you can refer to another headsets tests.
-
+(Note: Passing means the controller successfully moved in Gorilla Tag, while failing means it was too laggy, or did not move.)
 # How do I contribute?
 You can contribute by forking the repository, make changes, and then submit a pull request.
 Tests for other headsets are appreciated!
