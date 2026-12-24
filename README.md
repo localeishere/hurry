@@ -2,8 +2,10 @@
 > [!WARNING]
 > I, localeishere, am not responsible for any damage done to your device, I am also not responsible for any moderation caused by using this program.
 
-# hurry
+# Hurry
 Hurry is a tool made to increase predictions on Meta Quest VR headsets, leading to laggy movements (&lt;-----) which in turn makes your controller snap to places.
+
+Hurry *should* not do any damage to your headset, but it is not garunteed. Proceed at your own risk.
 
 All tests performed were tested on a Meta Quest 3 128gb.
 
@@ -17,16 +19,20 @@ All tests performed were tested on a Meta Quest 3 128gb.
 # How do I use Hurry?
 To use hurry, input one of the supported refresh rates of your headset, then input the SwapInterval.
 SwapInterval is the FPS cap of the headset, so 120hz with a SwapInterval of 2 would cap the FPS to 60fps.
+fps = RefreshRate / swapInterval
 Any whole number SwapInterval is supported, but it is recommended to use multiples of 2 (2, 4, 6, 8, etc.)
 
 # What swapIntervals should I use?
 In the tests directory, find your headset if available, if it isn't available, you can refer to another headsets tests.
+
+# How do I contribute?
+You can contribute by forking the repository, make changes, and then submit a pull request.
+Tests for other headsets are appreciated!
 
 # Anything extra?
 A graph of the refresh rates and their swapIntervals can be found below.
 ![Desmos graph](./images/graph.png)
 
 # Notes
-./scrcpy/scrcpy --no-audio --crop=2064:2208:0:0 -m 1024 --max-fps=60 -b 8M
-?? ./scrcpy/scrcpy -d --display-id=0 --no-audio --no-control --crop=1600:1600:230:300 -m 800 --max-fps=30 -b 2M --video-codec=h265 --print-fps
+scrcpy command for low-lag one-eyed view: ./scrcpy/scrcpy -d --display-id=0 --no-audio --no-control --crop=1600:1600:230:300 -m 800 --max-fps=30 -b 2M --video-codec=h265 --print-fps
 
