@@ -5,11 +5,18 @@
 # Hurry
 Hurry is a Python tool made to increase predictions on Meta Quest VR headsets, leading to laggy movements (&lt;-----) which in turn makes your controller snap to places.
 
-Hurry works over ADB, meaning you need a Meta Developer account (which is free! register at https://developers.facebook.com/documentation/development/register)
+Hurry works over ADB, meaning you need a free Meta Developer account
 
 Hurry *should* not do any damage to your headset, but it is not garunteed. Proceed at your own risk.
 
 All tests performed were tested on a Meta Quest 3 128gb.
+
+# Requirements
+- A Meta Developers account - https://developers.facebook.com/documentation/development/register
+- Python - https://www.python.org/
+- A Meta VR headset
+- ADB - https://developer.android.com/tools/releases/platform-tools
+- A PC
 
 # What refresh rates does my headset support?
 - Quest 1: 72
