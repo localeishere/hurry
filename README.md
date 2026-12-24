@@ -39,6 +39,16 @@ In the tests directory, find your headset if available, if it isn't available, y
 You can contribute by forking the repository, make changes, and then submit a pull request.
 Tests for other headsets are appreciated!
 
+# Mind giving this repository a star?
+Hurry was made with usability in mind.
+A star could really help the project grow.
+<a href="https://gitscore.live/repo-analyzer/localeishere/hurry">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/repo/localeishere/hurry?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/repo/localeishere/hurry?style=card" alt="GitScore Repo Score for localeishere/hurry" />
+  </picture>
+</a>
+
 # Anything extra?
 A graph of the refresh rates and their swapIntervals can be found below.
 ![Desmos graph](./images/graph.png)
