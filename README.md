@@ -9,8 +9,9 @@ Hurry works over ADB, meaning you need a free Meta Developer account
 
 Hurry *should* not do any damage to your headset, but it is not guaranteed. Proceed at your own risk.
 
-All tests performed were tested on a Meta Quest 3 128gb.
+All tests performed were tested on a Meta Quest 3 128GB.
 
+To run Hurry, simply run main.py with Python.
 # Requirements
 - A Meta Developers account - https://developers.facebook.com/documentation/development/register
 - Python - https://www.python.org/
@@ -26,7 +27,7 @@ All tests performed were tested on a Meta Quest 3 128gb.
 - Quest 3: 72-240 #207+ is reported buggy by SideQuest, which I saw flashes of passthrough. but yes, every refresh rate from 72 to 240
 
 # How do I use Hurry?
-To use hurry, input one of the supported refresh rates of your headset, then input the SwapInterval.
+To use Hurry, input one of the supported refresh rates of your headset, then input the SwapInterval.
 SwapInterval is the FPS cap of the headset, so 120hz with a SwapInterval of 2 would cap the FPS to 60fps.
 fps = RefreshRate / swapInterval
 Any whole number SwapInterval is supported, but it is recommended to use multiples of 2 (2, 4, 6, 8, etc.)
